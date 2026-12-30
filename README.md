@@ -1,104 +1,88 @@
-![Frontend developer.](https://i.postimg.cc/ZRq96Gy6/banner.png)
-<h1 align="center">Hi 👋, I'm Kazi Tanvir Ahmed</h1>
-<h3 align="center">Full Stack Developer focused on building scalable, production-ready web applications using React, Next.js, TypeScript, and Node.js.</h3>
-
-- 🚀 Building web and AI-powered applications with modern full-stack technologies
-
-- 🌱 Exploring advanced full-stack architecture, AI integrations, and cloud-native development
-
-- 👨‍💻 Portfolio: [kazi-tanvir-folio.vercel.app](https://kazi-tanvir-folio.vercel.app/)
-
-- 💬 Ask me about React, Next.js, TypeScript, Node.js, REST APIs, Authentication, CI/CD, and AI-powered applications
-
-- 📫 Reach me at: **kazi.tanvir.cou@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/kazi-tnvr-ahmed/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="kazi-tnvr" height="30" width="40" /></a>
-<a href="https://fb.com/ahmed.tnvr.999" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="ahmed.tnvr.999" height="30" width="40" /></a>
-<a href="https://instagram.com/tnvr_ahmed" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="tnvr_ahmed" height="30" width="40" /></a>
+<p align="center">
+  <img src="./assets/banner.png" alt="Kazi Tanvir Ahmed, full-stack software developer" width="100%">
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
+I'm a software developer at **Color Hut** in Dhaka, Bangladesh. I build multi-tenant SaaS products from database schema to deployed UI, mostly with **TypeScript, React, Next.js and Node.js**, and add AI where it saves people real work.
 
-<p align="left">
+**[Portfolio](https://kazi-tanvir-folio.vercel.app/)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/kazi-tnvr-ahmed/)** &nbsp;·&nbsp; **[kazi.tanvir.cou@gmail.com](mailto:kazi.tanvir.cou@gmail.com)**
 
-<!-- Frontend -->
-<a href="https://react.dev/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="react" width="40" height="40"/>
-</a>
+### Projects
 
-<a href="https://nextjs.org/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="nextjs" width="40" height="40"/>
-</a>
+<table>
+  <tr>
+    <td width="50%" valign="middle">
+      <a href="https://converra.pages.dev/"><img src="./assets/converra.jpg" alt="Converra's open orders board on a computer and the rider's delivery list on a phone"></a>
+    </td>
+    <td width="50%" valign="middle">
+      <h3>Converra</h3>
+      <p>Turns WhatsApp, Messenger, Instagram and Telegram chats into tracked orders. A Gemini agent drafts each order and a person approves it.</p>
+      <p><b>TypeScript, React, Hono, PostgreSQL, Go, NATS</b></p>
+      <p><a href="https://converra.pages.dev/">Live demo</a> · <a href="https://github.com/TanvirCou/converra">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://panda-shop-webapps.netlify.app/"><img src="./assets/panda-shop.png" alt="Panda Shop's AI shopping assistant recommending headphones"></a>
+      <h3>Panda Shop</h3>
+      <p>Multi-vendor e-commerce with AI semantic search, a RAG chatbot and Stripe payments.</p>
+      <p><b>React, Node.js, MongoDB, Gemini, Pinecone</b></p>
+      <p><a href="https://panda-shop-webapps.netlify.app/">Live demo</a> · <a href="https://github.com/TanvirCou/panda-shop">Code</a></p>
+    </td>
+    <td valign="top">
+      <a href="https://grade-sync-school.vercel.app/"><img src="./assets/gradesync.png" alt="GradeSync's admin dashboard with student, attendance and finance charts"></a>
+      <h3>GradeSync</h3>
+      <p>School management with separate access for admins, teachers, students and parents.</p>
+      <p><b>Next.js, TypeScript, Prisma, PostgreSQL, Clerk</b></p>
+      <p><a href="https://grade-sync-school.vercel.app/">Live demo</a> · <a href="https://github.com/TanvirCou/grade-sync">Code</a></p>
+    </td>
+  </tr>
+</table>
 
-<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
-</a>
+### At Color Hut
 
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-</a>
+- **MenuVerse and MenuSnap:** accounting, CRM, QR ordering and billing for two live restaurant SaaS platforms
+- **HR and payroll:** GPS-verified attendance, shifts, overtime and salary deductions
+- **CHTeam:** a shared customer inbox for Messenger and Instagram with AI replies
+- **Noviqra SSH:** a cross-platform desktop SSH client with encrypted team sharing
 
-<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwindcss" width="40" height="40"/>
-</a>
+### Tech stack
 
-<a href="https://getbootstrap.com/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" alt="bootstrap" width="40" height="40"/>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <img src="./assets/stack-light.svg" alt="TypeScript, JavaScript, Go, Python, React, Next.js, Redux, Tailwind CSS, Electron, Node.js, Bun, Express, PostgreSQL, MySQL, MongoDB, Prisma, Supabase, Firebase, Docker, GitHub Actions">
+</picture>
 
-<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="html5" width="40" height="40"/>
-</a>
+Also: Hono, NATS, Pinecone, Gemini, RAG and n8n
 
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="css3" width="40" height="40"/>
-</a>
+### GitHub activity
 
-<!-- Backend -->
-<a href="https://nodejs.org/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="nodejs" width="40" height="40"/>
-</a>
-
-<a href="https://expressjs.com/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="express" width="40" height="40"/>
-</a>
-
-<!-- Databases -->
-<a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="mongodb" width="40" height="40"/>
-</a>
-
-<a href="https://mongoosejs.com/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongoose/mongoose-original.svg" alt="mongoose" width="40" height="40"/>
-</a>
-
-<a href="https://www.postgresql.org/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="postgresql" width="40" height="40"/>
-</a>
-
-<a href="https://www.prisma.io/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prisma/prisma-original.svg" alt="prisma" width="40" height="40"/>
-</a>
-
-<!-- DevOps / Cloud -->
-<a href="https://www.docker.com/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="40" height="40"/>
-</a>
-
-<a href="https://firebase.google.com/" target="_blank" rel="noreferrer">
-  <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/>
-</a>
-
-<!-- Tools -->
-
-<a href="https://n8n.io/" target="_blank" rel="noreferrer">
-  <img src="https://cdn.simpleicons.org/n8n" alt="n8n" width="40" height="40"/>
-</a>
-
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TanvirCou&theme=github_dark">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TanvirCou&theme=github" alt="Contributions over the last year" width="99%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=TanvirCou&theme=github_dark">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=TanvirCou&theme=github" alt="Top languages by commit" width="49%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=TanvirCou&theme=github_dark">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=TanvirCou&theme=github" alt="Top languages by repository" width="49%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=TanvirCou&theme=github_dark">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=TanvirCou&theme=github" alt="GitHub stats" width="49%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=TanvirCou&theme=github_dark&utcOffset=6">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=TanvirCou&theme=github&utcOffset=6" alt="Commits by hour of the day" width="49%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=TanvirCou&area=true&hide_border=true&custom_title=Contributions%20in%20the%20last%2030%20days&bg_color=0d1117&color=f0f6fc&line=26a641&point=39d353&area_color=26a641">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=TanvirCou&area=true&hide_border=true&custom_title=Contributions%20in%20the%20last%2030%20days&bg_color=ffffff&color=1f2328&line=30a14e&point=216e39&area_color=40c463" alt="Contribution graph for the last 30 days" width="99%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=TanvirCou&hide_border=true&disable_animations=true&background=0d1117&stroke=3d444d&ring=26a641&fire=39d353&currStreakNum=f0f6fc&currStreakLabel=39d353&sideNums=26a641&sideLabels=f0f6fc&dates=9198a1">
+    <img src="https://streak-stats.demolab.com/?user=TanvirCou&hide_border=true&disable_animations=true&background=ffffff&stroke=d1d9e0&ring=40c463&fire=30a14e&currStreakNum=1f2328&currStreakLabel=216e39&sideNums=30a14e&sideLabels=1f2328&dates=59636e" alt="Contribution streak" width="60%">
+  </picture>
 </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=tanvircou&show_icons=true&locale=en&layout=compact" alt="tanvircou" /></p>
-
-<p><img align="right" src="https://github-readme-streak-stats.herokuapp.com/?user=tanvircou&" alt="tanvircou" /></p>
