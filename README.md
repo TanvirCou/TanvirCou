@@ -49,7 +49,7 @@ I'm a software developer at **Color Hut** in Dhaka, Bangladesh. I build multi-te
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-  <img src="./assets/stack-light.svg" alt="TypeScript, JavaScript, Go, Python, React, Next.js, Redux, Tailwind CSS, Electron, Node.js, Bun, Express, PostgreSQL, MySQL, MongoDB, Prisma, Supabase, Firebase, Docker, GitHub Actions">
+  <img src="./assets/stack-light.svg" alt="TypeScript, JavaScript, Go, Python, HTML, CSS, React, Next.js, Redux, Tailwind CSS, Bootstrap, Vite, Electron, Node.js, Bun, Express, PostgreSQL, MySQL, MongoDB, Prisma, Supabase, Firebase, Docker, Git, GitHub, GitHub Actions, Vercel, Netlify, Cloudflare, Postman" width="100%">
 </picture>
 
 Also: Hono, NATS, Pinecone, Gemini, RAG and n8n
@@ -58,31 +58,19 @@ Also: Hono, NATS, Pinecone, Gemini, RAG and n8n
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TanvirCou&theme=github_dark">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TanvirCou&theme=github" alt="Contributions over the last year" width="99%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark.svg">
+    <img src="./assets/contributions-light.svg" alt="Contributions per month over the last year" width="100%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=TanvirCou&theme=github_dark">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=TanvirCou&theme=github" alt="Top languages by commit" width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg">
+    <img src="./assets/languages-light.svg" alt="Languages used in public repositories" width="49%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=TanvirCou&theme=github_dark">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=TanvirCou&theme=github" alt="Top languages by repository" width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/streak-dark.svg">
+    <img src="./assets/streak-light.svg" alt="Active days, current streak and longest streak" width="49%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=TanvirCou&theme=github_dark">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=TanvirCou&theme=github" alt="GitHub stats" width="49%">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=TanvirCou&theme=github_dark&utcOffset=6">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=TanvirCou&theme=github&utcOffset=6" alt="Commits by hour of the day" width="49%">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=TanvirCou&area=true&hide_border=true&custom_title=Contributions%20in%20the%20last%2030%20days&bg_color=0d1117&color=f0f6fc&line=26a641&point=39d353&area_color=26a641">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=TanvirCou&area=true&hide_border=true&custom_title=Contributions%20in%20the%20last%2030%20days&bg_color=ffffff&color=1f2328&line=30a14e&point=216e39&area_color=40c463" alt="Contribution graph for the last 30 days" width="99%">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=TanvirCou&hide_border=true&disable_animations=true&background=0d1117&stroke=3d444d&ring=26a641&fire=39d353&currStreakNum=f0f6fc&currStreakLabel=39d353&sideNums=26a641&sideLabels=f0f6fc&dates=9198a1">
-    <img src="https://streak-stats.demolab.com/?user=TanvirCou&hide_border=true&disable_animations=true&background=ffffff&stroke=d1d9e0&ring=40c463&fire=30a14e&currStreakNum=1f2328&currStreakLabel=216e39&sideNums=30a14e&sideLabels=1f2328&dates=59636e" alt="Contribution streak" width="60%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/recent-dark.svg">
+    <img src="./assets/recent-light.svg" alt="Contributions per day over the last 30 days" width="100%">
   </picture>
 </p>
